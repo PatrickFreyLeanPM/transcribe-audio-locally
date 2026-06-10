@@ -1,0 +1,1 @@
+{"text": " Okay, this is a test.", "segments": [{"id": 0, "seek": 0, "start": 0.0, "end": 2.0, "text": " Okay, this is a test.", "tokens": [50364, 1033, 11, 341, 307, 257, 1500, 13, 50464], "temperature": 0.0, "avg_logprob": -0.42677884101867675, "compression_ratio": 0.7777777777777778, "no_speech_prob": 0.11176925152540207}], "language": "en"}
